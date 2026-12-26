@@ -10,19 +10,21 @@ declared dependencies.
 
 ## Dependencies
 
-Required: `firefox`, `mpv`, `audacious`, `nautilus`, `xarchiver`, `inkscape`,
-`gimp`, `mousepad`, `hyprland`, `hyprland-guiutils`, `hyprland-qt-support`,
-`hyprpolkitagent`, `wayland`, `greetd`, `polkit`, `qt5-quickcontrols2`, `qt5ct`,
-`qt6-tools`, `gtk4`, `gtk-layer-shell`, `gtk4-layer-shell`, `glib2`, `libdrm`,
-`mesa`, `mesa-utils`, `hyprshot`, `grim`, `slurp`, `satty`, `cliphist`,
-`wl-clipboard`, `wtype`, `swaybg`, `gsimplecal`, `udiskie`, `udisks2`,
-`adwaita-icon-theme`, `noto-fonts`, `noto-fonts-emoji`,
-`ttf-jetbrains-mono-nerd`, `ttf-nerd-fonts-symbols-mono`, `vivid`, `kitty`,
-`xdg-utils`, `gst-plugins-base`, `gst-plugins-good`, `wireplumber`, and
-`wireguard-tools`.
+Required: `wayland`, `hyprland`, `firefox`, `mpv`, `audacious`, `nautilus`,
+`gpu-screen-recorder`, `xarchiver`, `inkscape`, `gimp`, `mousepad`,
+`hyprland-guiutils`, `hyprland-qt-support`, `hyprpolkitagent`, `greetd`,
+`polkit`, `qt5-quickcontrols2`, `qt5ct`, `qt6-tools`, `gtk4`,
+`gtk-layer-shell`, `gtk4-layer-shell`, `glib2`, `libdrm`, `mesa`, `mesa-utils`,
+`grim`, `fastfetch`, `satty`, `cliphist`, `wl-clipboard`, `wtype`, `swaybg`,
+`gsimplecal`, `udiskie`, `udisks2`, `adwaita-icon-theme`, `vivid`, `imv`,
+`kitty`, `feh`, `xdg-utils`, `gst-plugins-base`, `gst-plugins-good`,
+`wireplumber`, `okular`, `zathura`, and `wireguard-tools`.
 
-Optional: `okular`, `zathura`, `feh`, `imv`, `gpu-screen-recorder`,
-`wf-recorder`, and `virtualbox-guest-utils`.
+Optional: `virtualbox-guest-utils`.
+
+ARGVUS Capture (`argvus capture`) takes its screenshots with `grim` and its
+recordings with `gpu-screen-recorder`. It does not need `hyprshot`, `slurp` or
+`wf-recorder`.
 
 The infrastructure packages `systemd-libs`, `gcc-libs`, `pam`, `shadow`, and
 `util-linux` are intentionally not direct dependencies.
