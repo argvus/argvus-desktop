@@ -33,9 +33,7 @@ depends=(
 	'libdrm'
 	'mesa'
 	'mesa-utils'
-	'hyprshot'
 	'grim'
-	'slurp'
     'fastfetch'
 	'satty'
 	'cliphist'
@@ -55,7 +53,6 @@ depends=(
 	'gst-plugins-good'
 	'wireplumber'
 	'okular'
-	'wf-recorder'
 	'zathura'
 	'wireguard-tools'
 )
