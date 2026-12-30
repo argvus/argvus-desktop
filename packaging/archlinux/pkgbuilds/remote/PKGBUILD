@@ -1,6 +1,6 @@
 # Maintainer: William C. Canin
 pkgname=argvus-desktop
-pkgver=0.0.0
+pkgver=0.1.0
 pkgrel=1
 pkgdesc="Everyday applications and desktop components for ARGVUS"
 arch=('any')
