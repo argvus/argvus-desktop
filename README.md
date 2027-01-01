@@ -20,7 +20,8 @@ Required: `wayland`, `hyprland`, `firefox`, `mpv`, `audacious`, `nautilus`,
 `kitty`, `feh`, `xdg-utils`, `gst-plugins-base`, `gst-plugins-good`,
 `wireplumber`, `okular`, `zathura`, and `wireguard-tools`.
 
-Optional: `virtualbox-guest-utils`.
+Optional guest packages, each for one hypervisor: `virtualbox-guest-utils` (VirtualBox),
+`qemu-guest-agent` (QEMU/KVM), `open-vm-tools` (VMware) and `hyperv` (Hyper-V).
 
 ARGVUS Capture (`argvus capture`) takes its screenshots with `grim` and its
 recordings with `gpu-screen-recorder`. It does not need `hyprshot`, `slurp` or

@@ -1,6 +1,6 @@
 # Maintainer: William C. Canin
 pkgname=argvus-desktop
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="Everyday applications and desktop components for ARGVUS"
 arch=('any')
@@ -58,6 +58,9 @@ depends=(
 )
 optdepends=(
 	'virtualbox-guest-utils: integration when running ARGVUS in VirtualBox'
+	'qemu-guest-agent: integration when running ARGVUS in QEMU/KVM'
+	'open-vm-tools: integration when running ARGVUS in VMware'
+	'hyperv: integration when running ARGVUS in Hyper-V'
 )
 options=('!debug')
 source=(
